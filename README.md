@@ -11,8 +11,8 @@ Kör requests.http i IntelliJ HTTP Client eller kopiera förfrågningarna till P
 
 Ändra id till en testpost som du själv skapat. DELETE raderar faktiskt data i samma databas som GUI:t använder.
 
-## Livekodning
-1. Visa L4:s befintliga GET och JSON. Skapa GameRequest och GameResponse (records).
+## Titta extra på följande i demokoden
+1. GameRequest och GameResponse (records).
 2. Ändra GameService till GameRequest; mappa GameForm i GamePageController. Båda använder samma service. Kontrollera GUI.
 3. Bygg GET list/detail, POST (201 + Location), PUT (200), DELETE (204).
 4. Lägg till GameNotFoundException och GameApiExceptionHandler. Testa 400/404 och kontrollera GUI efter varje skrivning.
