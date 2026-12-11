@@ -97,6 +97,12 @@ public class GamePageController {
         return "redirect:/games/" + updatedGame.getId();
     }
 
+    @PostMapping("/{id}/delete")
+    public String deleteGame(@PathVariable Long id) {
+        gameService.delete(id);
+        return "redirect:/games";
+    }
+
     private void addFormMetadata(Model model, String title, String action,
                                  String submitLabel, boolean editing, Long gameId) {
         model.addAttribute("formTitle", title);

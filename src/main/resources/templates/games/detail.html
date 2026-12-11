@@ -18,9 +18,17 @@
             <p th:text="${game.description}">Beskrivning</p>
             <p class="fs-5 fw-semibold" th:text="|${#numbers.formatDecimal(game.price, 1, 2)} kr|">149,00 kr</p>
             <span class="badge text-bg-warning" th:if="${game.featured}">Utvalt</span>
-            <div class="mt-4">
+            <div class="mt-4 d-flex  flex-wrap gap-2 align-items-center">
                 <a class="btn btn-primary" th:href="@{/games/{id}/edit(id=${game.id})}">Redigera spel</a>
                 <a class="btn btn-outline-secondary" th:href="@{/games}">Till listan</a>
+                <form th:action="@{/games/{id}/delete(id=${game.id})}"
+                      method="post"
+                      onsubmit="return confirm('Vill du verkligen radera spelet?');">
+
+                    <button type="submit" class="btn btn-danger">
+                        Radera spel
+                    </button>
+                </form>
             </div>
         </div>
     </article>
