@@ -1,5 +1,5 @@
 @base = http://localhost:8080/api/games
-@id = 11
+@id = 1
 # Ändra id till ett faktiskt ID. Använd en ny testpost vid DELETE.
 GET {{base}}
 Accept: application/json
