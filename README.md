@@ -13,8 +13,11 @@ Kör requests.http i IntelliJ HTTP Client eller kopiera förfrågningarna till P
 
 ## Titta extra på följande i demokoden
 1. GameRequest och GameResponse (records).
-2. Ändra GameService till GameRequest; mappa GameForm i GamePageController. Båda använder samma service. Kontrollera GUI.
-3. Bygg GET list/detail, POST (201 + Location), PUT (200), DELETE (204).
-4. Lägg till GameNotFoundException och GameApiExceptionHandler. Testa 400/404 och kontrollera GUI efter varje skrivning.
+2. Ändringar i GamePageController & GameApiController. Båda använder samma service.
+3. GET list/detail, POST, PUT & DELETE.
+4. API-Felhantering: GameNotFoundException och GameApiExceptionHandler.
 
-PUT ersätter alla skrivbara fält; PATCH ingår inte. API:t är avsiktligt utan autentisering och avsett för lokal undervisning, inte publik drift. ProblemDetail ger strukturerade API-fel; HTML-vyerna påverkas inte av det avgränsade advice:t. Databasen återfylls vid start om tabellen är helt tom, enligt L4:s initializer. Egna ändringar i L4, t.ex. error.html och bild, finns inte i ursprungszippen och måste kopieras separat om de önskas.
+ProblemDetail ger strukturerade API-fel; HTML-vyerna påverkas inte.
+
+API:t är avsiktligt utan autentisering och avsett för lokal demo, inte publik drift!
+
