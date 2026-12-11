@@ -1,5 +1,5 @@
 @base = http://localhost:8080/api/games
-@id = 1
+@id = 11
 # Ändra id till ett faktiskt ID. Använd en ny testpost vid DELETE.
 GET {{base}}
 Accept: application/json
@@ -17,7 +17,14 @@ Content-Type: application/json
 PUT {{base}}/{{id}}
 Content-Type: application/json
 
-{"title":"Demo Game","genre":"Adventure","platform":"PC","description":"Test via REST","price":249.00,"featured":false}
+{
+  "title": "Celeste",
+  "genre": "Platform",
+  "platform": "PC / Switch / PlayStation",
+  "description": "Hjälp Madeline att bestiga ett berg.",
+  "price": 199.00,
+  "featured": true
+}
 
 ###
 POST {{base}}

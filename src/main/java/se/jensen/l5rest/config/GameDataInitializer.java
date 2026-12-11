@@ -34,7 +34,7 @@ public class GameDataInitializer {
 
                 Game game3 = new Game();
                 game3.setTitle("Celeste");
-                game3.setGenre("Platformer");
+                game3.setGenre("Platform");
                 game3.setPlatform("PC / Switch / PlayStation");
                 game3.setDescription("Hjälp Madeline att bestiga ett berg.");
                 game3.setPrice(new BigDecimal("199.00"));
