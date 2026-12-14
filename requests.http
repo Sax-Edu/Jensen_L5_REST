@@ -12,19 +12,19 @@ GET {{base}}/{{id}}
 POST {{base}}
 Content-Type: application/json
 
-{"title":"Demo Game","genre":"Adventure","platform":"PC","description":"Test via REST","price":199.00,"featured":false}
+{"title":"Lesson Game","genre":"Adventure","platform":"Atari","description":"Test igen via REST","price":99.00,"featured":false}
 
 ###
 PUT {{base}}/{{id}}
 Content-Type: application/json
 
-{"title":"Demo Game","genre":"Adventure","platform":"PC","description":"Test via REST","price":249.00,"featured":false}
+{"title":"Lesson Game","genre":"Adventure","platform":"PC","description":"Test igen via REST","price":799.00,"featured":false}
 
 ###
 POST {{base}}
 Content-Type: application/json
 
-{"title":"Demo Game","genre":"Adventure","platform":"PC","description":"Test via REST","price":-1,"featured":false}
+{"title":"Demo Game","genre":"Adventure","platform":"PC", "description":"Test via REST","price":-1,"featured":false}
 
 ###
 GET {{base}}/999999999

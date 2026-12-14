@@ -94,9 +94,3 @@ Lokalt undervisningsdemo utan autentisering eller behörighetskontroll.
 Extern API-integration och publik drift ingår inte idag. 
 DELETE i GUI är frivilligt i examinationen. 
 PostgreSQL används i demot; MongoDB är också tillåtet i de individuella projekten.
-
-## Referenser
-
-- Spring MVC: https://docs.spring.io/spring-framework/reference/web/webmvc.html
-- HTTP-semantik: https://www.rfc-editor.org/rfc/rfc9110
-- Problem Details: https://www.rfc-editor.org/rfc/rfc9457
